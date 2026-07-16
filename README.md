@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Manu 👋
 
-<!--
-**S-MANU/S-MANU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of Kosmorion Private Limited.
 
-Here are some ideas to get you started:
+I build AI-powered software platforms that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Products
+
+- 🏠 SITEclub – Live Property Map Platform
+- ⚖️ AI Legal Assistant (Working Title)
+- 🏢 Build Visit – Construction & Sales Visit Management
+- 📝 Kosmorion Fill – Intelligent Form Automation
+
+## 💻 Tech Stack
+
+JavaScript • Node.js • Firebase • Firestore • HTML • CSS • Google Maps Platform • OpenAI • Git • SQL
+
+## 🌱 Currently Building
+
+AI-powered legal document intelligence using Retrieval-Augmented Generation (RAG), OCR, semantic search, and vector retrieval.
+
+## 📫 Connect
+
+LinkedIn:
+https://www.linkedin.com/in/kosmorion
